@@ -5,12 +5,12 @@ terraform {
       version = "4.39.0"
     }
   }
-  # backend "azurerm" {
-  #   resource_group_name = "value"
-  #   storage_account_name = "value"
-  #   container_name = "value"
-  #   key = "value"
-  #}
+  backend "azurerm" {
+    resource_group_name = "Devrg855"
+    storage_account_name = "storage94"
+    container_name = "containerrs446"
+    key = "dev.tfstate"
+  }
 }
 provider "azurerm" {
   features {}

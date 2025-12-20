@@ -44,9 +44,9 @@ stages:
                 command: init
                 workingDirectory: $(Work_Dir)
                 backendServiceArm: $(devServiceConnection)
-                backendAzureRmResourceGroupName: $(devTFStateRG)
-                backendAzureRmStorageAccountName: $(devTFStateSA) stgunjandev24794
-                backendAzureRmContainerName: $(devTFStateContainer) tfdevgunjan
+                backendAzureRmResourceGroupName: $(Devrg855)
+                backendAzureRmStorageAccountName: $(devTFStateSA) sharma9045r4
+                backendAzureRmContainerName: $(devTFStateContainer) tfrajan
                 backendAzureRmKey: $(devTFStateKey)
                 backendAzureRmUseEntraIdForAuthentication: true
 
